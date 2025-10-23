@@ -4,7 +4,7 @@ import styles from '../css/footer.module.css'
 const Footer = () => {
   return (
     <footer className={styles.footer}>
-        <p>&copt;-2025 -direitos reservados</p>
+        <p>&copy;-2025 -direitos reservados</p>
 
     </footer>
   )
