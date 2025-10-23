@@ -17,13 +17,13 @@ const Header = () => {
         </nav>
         <div className={styles.mudarCor}>
             <input type="button"
-             className={`${styles.cor} ${styles.cor}`}
+             className={`${styles.cor} ${styles.cor1}`}
              onClick={()=>trocarCor('#3ae4b1')} />
              <input type="button"
-             className={`${styles.cor} ${styles.cor}`}
+             className={`${styles.cor} ${styles.cor2}`}
              onClick={()=>trocarCor('#c13af2')} />
              <input type="button"
-             className={`${styles.cor} ${styles.cor}`}
+             className={`${styles.cor} ${styles.cor3}`}
              onClick={()=>trocarCor('#fbff24')} />
         </div>
     </header>

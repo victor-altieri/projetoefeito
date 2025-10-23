@@ -1,0 +1,49 @@
+
+header{
+    background:#fff;
+    color:#333;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 20px 5px #333;
+    border-radius:40px;
+}
+header .logo{
+    width:50px;
+    heigth:50px;
+    border-radius:50px
+    
+}
+header nav{
+    display:flex;
+    gap:20px;
+}
+header nav a{
+    text-decoration:none;
+    color:#555;
+    font-weight:800;
+    transition: color 0.3s ease;
+}
+header nav a:hover{
+    color:#3ae4b1;
+}
+.mudarCor{
+    display:flex;
+    gap:10px;
+}
+.cor{
+    width:30px;
+    heigth:30px;
+    border-radius:50%;
+    cursor:pointer;
+}
+.cor1{
+    background:#3ae4b1;
+}
+.cor2{
+    background:#c12af2;
+}
+.cor3{
+    background:#fbff24;
+}
